@@ -94,7 +94,7 @@ ptyprocess==0.6.0
 pycodestyle==2.6.0
 pycparser==2.20
 pyerfa==2.0.0
-Pygments==2.11.2
+Pygments==2.20.0
 pyparsing==2.4.7
 pyrsistent==0.17.3
 pyshp==2.1.3
