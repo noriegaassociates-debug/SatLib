@@ -3,7 +3,7 @@ anyio==3.3.3
 appnope==0.1.2
 argcomplete==1.12.3
 argon2-cffi==20.1.0
-astropy==4.3.1
+astropy==5.3.3
 astroquery==0.4.1
 async-generator==1.10
 attrs==20.3.0
