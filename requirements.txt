@@ -36,7 +36,7 @@ importlib-metadata==3.1.1
 ipdb==0.13.4
 ipykernel==6.4.1
 ipympl==0.6.3
-ipython==7.32.0
+ipython==8.10.0
 ipython-genutils==0.2.0
 ipywidgets==7.6.3
 itsdangerous==1.1.0
